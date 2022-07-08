@@ -11,7 +11,7 @@ Goal:
 Definition: 
 In this game, we are supposed to hit a number of bricks using a moving ball placed on a piece of wood and break the bricks. But you should note that there are some rules in this game that you have to pay attention to in order to win.
 
-Rules:
+Rules and ideas:
     1. There are some Bricks that never break and the ball bounces back when hitting them
     2. To completely destroy the bricks, you have to hit each of them 2 times so that the first time they crack and the second time they are completely 
     destroyed

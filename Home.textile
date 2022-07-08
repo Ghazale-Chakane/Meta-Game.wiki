@@ -2,6 +2,7 @@ Welcome to the Meta-Game wiki! by ghazal.ch and arMan
 
     • On this page you will see our ideas for the project that we intend to implement.
 
+
 Game: Block breaker
 Goal: Break all the bricks
 

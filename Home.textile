@@ -4,9 +4,7 @@ Welcome to the Meta-Game wiki! by ghazal.ch and arMan
 
   Game: Block breaker
   Goal: Break all the bricks.
-
-
-  Definition: 
+ Definition: 
 In this game, we are supposed to hit a number of bricks using a moving ball placed on a piece of wood and break the bricks. But you should note that there are some rules in this game that you have to pay attention to in order to win.
 
 Rules:

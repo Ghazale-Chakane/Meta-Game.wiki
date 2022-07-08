@@ -16,3 +16,7 @@ Rules:
     3. There will be an option that will change the speed of the ball to make the game harder or easier
     4. And there will also be another option that can be used to convert one ball into several balls so that the game ends more quickly and easily.
 
+Here you can see a picture of one of the versions of this game:
+![unnamed](https://user-images.githubusercontent.com/82727653/178038250-3dd12ea3-fd5a-4917-b47f-2fb495fe338b.png)
+
+

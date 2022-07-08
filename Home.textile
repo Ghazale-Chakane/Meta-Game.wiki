@@ -1,0 +1,16 @@
+Welcome to the Meta-Game wiki! by ghazal.ch and arMan 
+
+    • On this page you will see our ideas for the project that we intend to implement.
+  Game: Block breaker
+  Goal: Break all the bricks.
+
+ Definition: 
+In this game, we are supposed to hit a number of bricks using a moving ball placed on a piece of wood and break the bricks. But you should note that there are some rules in this game that you have to pay attention to in order to win.
+
+Rules:
+    1. There are some Bricks that never break and the ball bounces back when hitting them
+    2. To completely destroy the bricks, you have to hit each of them 2 times so that the first time they crack and the second time they are completely 
+    destroyed
+    3. There will be an option that will change the speed of the ball to make the game harder or easier
+    4. And there will also be another option that can be used to convert one ball into several balls so that the game ends more quickly and easily.
+
